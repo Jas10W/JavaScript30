@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --spacing: 10px;
+  --baseColor: #c6ac8f;
+  --blur: 0px;
+  --radius: 10px;
+}
+
+body {
+  text-align: center;
+  background-color: #5e503f;
+  color: white;
+
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius);
+  filter: blur(var(--blur));
+}
+
+.card {
+  width: min(80vw, 1200px);
+  height: 80vh;
+
+  border-radius: var(--radius);
+  padding: var(--spacing);
+  background-color: var(--baseColor);
+}
+
+#js {
+  color: var(--baseColor);
+}
